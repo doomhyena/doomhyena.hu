@@ -24,7 +24,6 @@ export function AboutSection() {
           <div className="rounded-xl border border-white/10 bg-[var(--surface1)] p-5">
             <p className="text-sm text-[var(--accent)]">{a.backgroundHeading}</p>
             <div className="mt-4 space-y-4 text-base leading-8 text-[var(--text)]">
-              <p>{a.locationParagraph}</p>
               <div className="space-y-4">
                 {a.education.map((edu) => (
                   <div key={edu.name}>

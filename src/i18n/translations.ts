@@ -26,6 +26,52 @@ const scholaDescHu = `
   </ul>
 `;
 
+const sysOpsDescEn = `
+  <p>I completed the <strong>IT Systems and Application Operations Technician</strong> program. The training covered computer operation and hardware maintenance, workstation and network operating systems, local network design, cybersecurity fundamentals, and cloud services.</p>
+
+  <p>Key competencies I gained:</p>
+  <ul class="list-disc ml-6 space-y-1">
+    <li>Operating and managing computer systems; installing, maintaining, and using office, multimedia, and communication applications.</li>
+    <li>Hardware assembly, maintenance, and repair of computers and peripherals.</li>
+    <li>Installation and maintenance of workstation operating systems.</li>
+    <li>Installation, operation, and maintenance of network devices, network operating systems, and core internet services.</li>
+    <li>Building and maintaining small local area networks.</li>
+    <li>Designing and monitoring small home, office, and medium-sized networks.</li>
+    <li>Installing and configuring IT security tools, firewalls, and antivirus software.</li>
+    <li>Managing cloud services.</li>
+  </ul>
+
+  <p class="mt-3">Technologies and tools used during the training:</p>
+  <ul class="list-disc ml-6 space-y-1">
+    <li><code class="rounded bg-[var(--surface0)] px-1.5">Cisco Packet Tracer</code></li>
+    <li><code class="rounded bg-[var(--surface0)] px-1.5">Oracle VirtualBox</code></li>
+    <li><code class="rounded bg-[var(--surface0)] px-1.5">Amazon Web Services (AWS)</code></li>
+  </ul>
+`;
+
+const sysOpsDescHu = `
+  <p>Elvégeztem az <strong>Informatikai rendszer- és alkalmazás-üzemeltető technikus</strong> képzést. A képzés átfogó ismereteket nyújtott a számítógépes rendszerek és perifériák hardveres kezelésétől, a munkaállomási és hálózati operációs rendszereken át, a helyi hálózatok tervezéséig, az informatikai biztonságig és a felhőszolgáltatásokig.</p>
+
+  <p>A képzés során megszerzett főbb kompetenciáim:</p>
+  <ul class="list-disc ml-6 space-y-1">
+    <li>Számítógépek kezelése és üzemeltetése, valamint irodai, multimédiás és kommunikációs alkalmazások telepítése, karbantartása és használata.</li>
+    <li>Számítógépek és perifériáik hardveres szerelése, karbantartása és javítása.</li>
+    <li>Munkaállomások operációs rendszereinek telepítése és karbantartása.</li>
+    <li>Hálózati eszközök, hálózati operációs rendszerek és alapvető internetes szolgáltatások telepítése, üzemeltetése és karbantartása.</li>
+    <li>Kisebb helyi hálózatok kiépítése és karbantartása.</li>
+    <li>Kisebb otthoni, irodai és közepes méretű hálózatok tervezése és felügyelete.</li>
+    <li>Informatikai biztonsági eszközök, tűzfalak és vírusvédelmi szoftverek telepítése és konfigurálása.</li>
+    <li>Felhőszolgáltatások kezelése.</li>
+  </ul>
+
+  <p class="mt-3">A képzés során megismert és használt technológiák és eszközök:</p>
+  <ul class="list-disc ml-6 space-y-1">
+    <li><code class="rounded bg-[var(--surface0)] px-1.5">Cisco Packet Tracer</code></li>
+    <li><code class="rounded bg-[var(--surface0)] px-1.5">Oracle VirtualBox</code></li>
+    <li><code class="rounded bg-[var(--surface0)] px-1.5">Amazon Web Services (AWS)</code></li>
+  </ul>
+`;
+
 export const translations = {
   en: {
     navbar: {
@@ -96,7 +142,6 @@ export const translations = {
         'My portfolio includes student-focused software, public tooling, and standalone desktop applications.',
       ],
       backgroundHeading: '## Education & Background',
-      locationParagraph: 'I currently live in Budapest, Hungary.',
       focusHeading: '## Focus Areas',
       focusAreas: [
         'Software Development',
@@ -114,8 +159,8 @@ export const translations = {
         {
           name: 'IT Systems and Application Operations Technician',
           href: '#',
-          date: 'since 2025.11.14.',
-          description: 'Currently in progress.',
+          date: '2025.11.14. – 2026.09.30.',
+          description: sysOpsDescEn,
         },
         {
           name: 'Computer Engineering',
@@ -301,6 +346,36 @@ export const translations = {
             { label: 'Platform', value: 'Windows, macOS, Linux' },
           ],
         },
+        {
+          title: 'Technova Zrt.',
+          href: 'https://github.com/doomhyena/technovazrt',
+          description:
+            'A multi-site corporate network and server infrastructure project developed in a team during my IT Systems and Application Operations Technician training, where my primary responsibility was building and configuring the server environments.',
+          responsibilities: [
+            'Configured Windows Server 2022 with Active Directory, DNS, DHCP, IIS, SMB file shares, Group Policy, and scheduled backups',
+            'Set up Ubuntu Server 24.04 with Apache, MariaDB, BIND9, UFW, and Bash automation scripts',
+            'Created and managed virtual server environments using Oracle VirtualBox',
+            'Collaborated with the team on multi-site network topology design and simulation in Cisco Packet Tracer (VLANs, OSPF, NAT/PAT, ACLs)',
+          ],
+          technologies: [
+            'Windows Server 2022',
+            'Ubuntu Server 24.04',
+            'Active Directory',
+            'Cisco Packet Tracer',
+            'Oracle VirtualBox',
+            'PowerShell',
+            'Bash',
+            'DNS',
+            'DHCP',
+            'Apache',
+            'MariaDB',
+          ],
+          stats: [
+            { label: 'Type', value: 'Infrastructure' },
+            { label: 'Role', value: 'Team / Server Admin' },
+            { label: 'Focus', value: 'Server Deployment' },
+          ],
+        },
       ],
     },
     networking: {
@@ -396,7 +471,7 @@ export const translations = {
         focus: '$ focus',
       },
       badge: 'Rólam',
-      heading: 'Szoftverfejlesztői portfólió',
+      heading: 'Szoftverfejlesztő',
       description:
         'Webes és asztali alkalmazásokat készítek, emellett Linux rendszerekkel és hálózati megoldásokkal is dolgozom. Lentebb elérhetők a projektjeim, forráskódjaim és kapcsolatfelvételi pontjaim.',
       listItems: [
@@ -432,7 +507,6 @@ export const translations = {
         'A portfóliómban diákokat támogató szoftverek, nyilvános eszközök és önálló asztali alkalmazások is szerepelnek.',
       ],
       backgroundHeading: '## Tanulmányok & Háttér',
-      locationParagraph: 'Jelenleg Budapesten élek, Magyarországon.',
       focusHeading: '## Fókuszterületek',
       focusAreas: [
         'Szoftverfejlesztés',
@@ -450,8 +524,8 @@ export const translations = {
         {
           name: 'Informatikai rendszer- és alkalmazás-üzemeltető technikus',
           href: '#',
-          date: '2025.11.14. óta',
-          description: 'Jelenleg folyamatban.',
+          date: '2025.11.14. – 2026.09.30.',
+          description: sysOpsDescHu,
         },
         {
           name: 'Mérnökinformatikus',
@@ -635,6 +709,36 @@ export const translations = {
             { label: 'Típus', value: 'Asztali alkalmazás' },
             { label: 'Fókusz', value: 'e-Kréta kiegészítő' },
             { label: 'Platform', value: 'Windows, macOS, Linux' },
+          ],
+        },
+        {
+          title: 'Technova Zrt.',
+          href: 'https://github.com/doomhyena/technovazrt',
+          description:
+            'Több telephelyes vállalati hálózati és szerverinfrastruktúra-projekt, amelyet csapatban valósítottunk meg az Informatikai rendszer- és alkalmazás-üzemeltető technikus képzés során, ahol a fő feladatom a szerverkörnyezetek kialakítása és konfigurálása volt.',
+          responsibilities: [
+            'Windows Server 2022-t konfiguráltam Active Directory, DNS, DHCP, IIS, SMB megosztások, Group Policy és mentések beállításával',
+            'Ubuntu Server 24.04-et üzemeltem be Apache, MariaDB, BIND9, UFW és Bash automatizációs scriptek használatával',
+            'Virtuális szerverkörnyezeteket hoztam létre és kezeltem Oracle VirtualBox segítségével',
+            'Csapatban terveztük és szimuláltuk a több telephelyes hálózati topológiát Cisco Packet Tracerben (VLAN, OSPF, NAT/PAT, ACL)',
+          ],
+          technologies: [
+            'Windows Server 2022',
+            'Ubuntu Server 24.04',
+            'Active Directory',
+            'Cisco Packet Tracer',
+            'Oracle VirtualBox',
+            'PowerShell',
+            'Bash',
+            'DNS',
+            'DHCP',
+            'Apache',
+            'MariaDB',
+          ],
+          stats: [
+            { label: 'Típus', value: 'Infrastruktúra' },
+            { label: 'Szerepkör', value: 'Csapat / Szervergazda' },
+            { label: 'Fókusz', value: 'Szerverek kialakítása' },
           ],
         },
       ],
