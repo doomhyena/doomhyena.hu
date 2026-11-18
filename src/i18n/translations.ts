@@ -211,23 +211,6 @@ export const translations = {
       details: 'Details',
       items: [
         {
-          title: 'Jegyzettár',
-          href: 'https://github.com/doomhyena/jegyzetar.eu-src',
-          description:
-            'Student-focused note-sharing platform where I worked on the frontend and key user-facing workflows.',
-          responsibilities: [
-            'Built and refined frontend screens and layout components',
-            'Implemented profile editing and account-related interface flows',
-            'Added localization support and client-side validation improvements',
-          ],
-          technologies: ['PHP', 'MySQL', 'JavaScript', 'React (planned)', 'GitHub'],
-          stats: [
-            { label: 'Type', value: 'Student website' },
-            { label: 'Role', value: 'Frontend' },
-            { label: 'Focus', value: 'Sharing notes' },
-          ],
-        },
-        {
           title: 'AutoOrganizer',
           href: 'https://github.com/doomhyena/AutoOrganizer',
           description:
@@ -345,37 +328,7 @@ export const translations = {
             { label: 'Focus', value: 'e-Kréta companion' },
             { label: 'Platform', value: 'Windows, macOS, Linux' },
           ],
-        },
-        {
-          title: 'Technova Zrt.',
-          href: 'https://github.com/doomhyena/technovazrt',
-          description:
-            'A multi-site corporate network and server infrastructure project developed in a team during my IT Systems and Application Operations Technician training, where my primary responsibility was building and configuring the server environments.',
-          responsibilities: [
-            'Configured Windows Server 2022 with Active Directory, DNS, DHCP, IIS, SMB file shares, Group Policy, and scheduled backups',
-            'Set up Ubuntu Server 24.04 with Apache, MariaDB, BIND9, UFW, and Bash automation scripts',
-            'Created and managed virtual server environments using Oracle VirtualBox',
-            'Collaborated with the team on multi-site network topology design and simulation in Cisco Packet Tracer (VLANs, OSPF, NAT/PAT, ACLs)',
-          ],
-          technologies: [
-            'Windows Server 2022',
-            'Ubuntu Server 24.04',
-            'Active Directory',
-            'Cisco Packet Tracer',
-            'Oracle VirtualBox',
-            'PowerShell',
-            'Bash',
-            'DNS',
-            'DHCP',
-            'Apache',
-            'MariaDB',
-          ],
-          stats: [
-            { label: 'Type', value: 'Infrastructure' },
-            { label: 'Role', value: 'Team / Server Admin' },
-            { label: 'Focus', value: 'Server Deployment' },
-          ],
-        },
+        }
       ],
     },
     networking: {
@@ -475,7 +428,7 @@ export const translations = {
       description:
         'Webes és asztali alkalmazásokat készítek, emellett Linux rendszerekkel és hálózati megoldásokkal is dolgozom. Lentebb elérhetők a projektjeim, forráskódjaim és kapcsolatfelvételi pontjaim.',
       listItems: [
-        'Fő stack: Java, TypeScript, React, PHP, Go',
+        'Fő stack: TypeScript, React, C#, ASP.net',
         'Fókusz: termékfejlesztés, rendszer-szemlélet, megbízhatóság',
         'Nyitott vagyok junior szoftverfejlesztői lehetőségekre',
       ],
@@ -575,23 +528,6 @@ export const translations = {
       stack: 'Stack',
       details: 'Részletek',
       items: [
-        {
-          title: 'Jegyzettár',
-          href: 'https://github.com/doomhyena/jegyzetar.eu-src',
-          description:
-            'Diákoknak szóló jegyzetmegosztó platform, ahol főként a frontend és a felhasználói folyamatok fejlesztésén dolgoztam.',
-          responsibilities: [
-            'Frontend nézeteket és elrendezési elemeket fejlesztettem',
-            'Profilszerkesztési és fiókhoz kapcsolódó felhasználói folyamatokat építettem',
-            'Nyelvi támogatást és kliensoldali validációs fejlesztéseket adtam hozzá',
-          ],
-          technologies: ['PHP', 'MySQL', 'JavaScript', 'React (tervezett)', 'GitHub'],
-          stats: [
-            { label: 'Típus', value: 'Diák weboldal' },
-            { label: 'Szerepkör', value: 'Frontend' },
-            { label: 'Fókusz', value: 'Jegyzetek megosztása' },
-          ],
-        },
         {
           title: 'AutoOrganizer',
           href: 'https://github.com/doomhyena/AutoOrganizer',
@@ -710,37 +646,7 @@ export const translations = {
             { label: 'Fókusz', value: 'e-Kréta kiegészítő' },
             { label: 'Platform', value: 'Windows, macOS, Linux' },
           ],
-        },
-        {
-          title: 'Technova Zrt.',
-          href: 'https://github.com/doomhyena/technovazrt',
-          description:
-            'Több telephelyes vállalati hálózati és szerverinfrastruktúra-projekt, amelyet csapatban valósítottunk meg az Informatikai rendszer- és alkalmazás-üzemeltető technikus képzés során, ahol a fő feladatom a szerverkörnyezetek kialakítása és konfigurálása volt.',
-          responsibilities: [
-            'Windows Server 2022-t konfiguráltam Active Directory, DNS, DHCP, IIS, SMB megosztások, Group Policy és mentések beállításával',
-            'Ubuntu Server 24.04-et üzemeltem be Apache, MariaDB, BIND9, UFW és Bash automatizációs scriptek használatával',
-            'Virtuális szerverkörnyezeteket hoztam létre és kezeltem Oracle VirtualBox segítségével',
-            'Csapatban terveztük és szimuláltuk a több telephelyes hálózati topológiát Cisco Packet Tracerben (VLAN, OSPF, NAT/PAT, ACL)',
-          ],
-          technologies: [
-            'Windows Server 2022',
-            'Ubuntu Server 24.04',
-            'Active Directory',
-            'Cisco Packet Tracer',
-            'Oracle VirtualBox',
-            'PowerShell',
-            'Bash',
-            'DNS',
-            'DHCP',
-            'Apache',
-            'MariaDB',
-          ],
-          stats: [
-            { label: 'Típus', value: 'Infrastruktúra' },
-            { label: 'Szerepkör', value: 'Csapat / Szervergazda' },
-            { label: 'Fókusz', value: 'Szerverek kialakítása' },
-          ],
-        },
+        }
       ],
     },
     networking: {
