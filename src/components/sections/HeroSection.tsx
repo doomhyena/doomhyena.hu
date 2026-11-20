@@ -22,8 +22,8 @@ export function HeroSection() {
 
   return (
     <section id="hero" className="scroll-mt-24 py-14 sm:py-20 lg:py-24">
-      <Container>
-        <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
+      <Container className="max-w-[88rem]">
+        <div className="grid gap-8 lg:grid-cols-[1.35fr_0.9fr]">
           <TerminalWindow title={h.terminalTitle}>
             <div className="space-y-6 text-sm leading-7 sm:text-base">
               <div>
@@ -32,7 +32,7 @@ export function HeroSection() {
                   <h1 className="text-4xl font-semibold tracking-tight text-white sm:text-5xl">
                     {h.name}
                   </h1>
-                  <p className="mt-3 max-w-2xl text-base leading-7 text-[var(--subtext)] sm:text-lg">
+                  <p className="mt-3 text-base leading-7 text-[var(--subtext)] sm:text-lg">
                     {h.title}
                   </p>
                   <div className="mt-4 space-y-1 font-mono text-sm">

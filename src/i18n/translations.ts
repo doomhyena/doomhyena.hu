@@ -92,11 +92,11 @@ export const translations = {
     ],
     hero: {
       name: 'doomhyena',
-      title: 'Software Developer • System Administrator • Computer Engineering Student',
+      title: 'Software/Game Developer • System Administrator • Computer Engineering Student',
       statusLines: [
         'I build maintainable web and desktop applications.',
         'I work with Linux systems and networking foundations.',
-        'I focus on practical, user-facing software projects.',
+        'I also have an interest in game development.',
       ],
       terminalFacts: ['React + TypeScript', 'Java and Go projects', 'Linux and networking'],
       terminalTitle: '~/README.md',
@@ -108,7 +108,7 @@ export const translations = {
       badge: 'About',
       heading: 'Software Developer',
       description:
-        'I build web and desktop applications, with hands-on work in Linux systems and networking. You can view projects, source code, and contact options below.',
+        'I build web and desktop applications and have an interest in game development, alongside hands-on work in Linux systems and networking. You can view projects, source code, and contact options below.',
       listItems: [
         'Main stack: TypeScript, React, C#, ASP.net',
         'Focus areas: product development, system-level thinking, and reliability',
@@ -137,7 +137,7 @@ export const translations = {
       description: 'Professional background, studies, and current technical focus.',
       terminalTitle: '~/about/README.md',
       introParagraphs: [
-        'I am a Hungarian software developer and tester with a strong interest in software engineering, Linux systems, and networking.',
+        'I am a Hungarian software developer and tester with a strong interest in software engineering, game development, Linux systems, and networking.',
         'I like building practical tools, improving existing projects, and learning continuously through real product work.',
         'My portfolio includes student-focused software, public tooling, and standalone desktop applications.',
       ],
@@ -145,6 +145,7 @@ export const translations = {
       focusHeading: '## Focus Areas',
       focusAreas: [
         'Software Development',
+        'Game Development',
         'System Administration',
         'Networking Infrastructure',
         'IT Education',
@@ -410,11 +411,11 @@ export const translations = {
     ],
     hero: {
       name: 'doomhyena',
-      title: 'Szoftverfejlesztő • Rendszergazda • Mérnökinformatikus hallgató',
+      title: 'Szoftver/játék fejlesztő • Rendszergazda • Mérnökinformatikus hallgató',
       statusLines: [
         'Karbantartható webes és asztali alkalmazásokat fejlesztek.',
         'Linux rendszerekkel és hálózati alapokkal is aktívan foglalkozom.',
-        'A gyakorlati, felhasználóközpontú projektekre koncentrálok.',
+        'Játékfejlesztéssel is szívesen foglalkozom.',
       ],
       terminalFacts: ['React + TypeScript', 'Java és Go projektek', 'Linux és hálózatok'],
       terminalTitle: '~/README.md',
@@ -426,7 +427,7 @@ export const translations = {
       badge: 'Rólam',
       heading: 'Szoftverfejlesztő',
       description:
-        'Webes és asztali alkalmazásokat készítek, emellett Linux rendszerekkel és hálózati megoldásokkal is dolgozom. Lentebb elérhetők a projektjeim, forráskódjaim és kapcsolatfelvételi pontjaim.',
+        'Webes és asztali alkalmazásokat készítek, játékfejlesztéssel is foglalkozom, emellett Linux rendszerekkel és hálózati megoldásokkal dolgozom. Lentebb elérhetők a projektjeim, forráskódjaim és kapcsolatfelvételi pontjaim.',
       listItems: [
         'Fő stack: TypeScript, React, C#, ASP.net',
         'Fókusz: termékfejlesztés, rendszer-szemlélet, megbízhatóság',
@@ -455,7 +456,7 @@ export const translations = {
       description: 'Szakmai háttér, tanulmányok és aktuális technológiai fókusz.',
       terminalTitle: '~/about/README.md',
       introParagraphs: [
-        'Magyar szoftverfejlesztő és tesztelő vagyok, akit különösen a szoftverfejlesztés, a Linux rendszerek és a hálózatok érdekelnek.',
+        'Magyar szoftverfejlesztő és tesztelő vagyok, akit különösen a szoftverfejlesztés, a játékfejlesztés, a Linux rendszerek és a hálózatok érdekelnek.',
         'Szívesen készítek gyakorlati eszközöket, fejlesztek meglévő projekteket, és valós termékmunka közben tanulok folyamatosan.',
         'A portfóliómban diákokat támogató szoftverek, nyilvános eszközök és önálló asztali alkalmazások is szerepelnek.',
       ],
@@ -463,6 +464,7 @@ export const translations = {
       focusHeading: '## Fókuszterületek',
       focusAreas: [
         'Szoftverfejlesztés',
+        'Játékfejlesztő',
         'Rendszerüzemeltetés',
         'Hálózati infrastruktúra',
         'Informatika oktatás',

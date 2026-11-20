@@ -1,5 +1,9 @@
 import type { PropsWithChildren } from 'react'
 
-export function Container({ children }: PropsWithChildren) {
-  return <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">{children}</div>
+interface ContainerProps extends PropsWithChildren {
+  className?: string;
+}
+
+export function Container({ children, className = "" }: ContainerProps) {
+  return <div className={`mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 ${className}`}>{children}</div>
 }
