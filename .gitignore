@@ -1,12 +1,9 @@
-# dependencies
 node_modules/
 
-# build output
 dist/
 .vite/
 coverage/
 
-# logs
 logs/
 *.log
 npm-debug.log*
@@ -14,12 +11,10 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# environment files
 .env
 .env.*
 !.env.example
 
-# editor and IDE files
 .vscode/
 .idea/
 *.suo
@@ -29,17 +24,16 @@ pnpm-debug.log*
 *.swp
 *.swo
 
-# OS files
 .DS_Store
 Thumbs.db
 Desktop.ini
 
-# TypeScript
 *.tsbuildinfo
 
-# local cache and temporary files
 .tmp/
 tmp/
 temp/
 .cache/
 .eslintcache
+
+src/content/blog/*.md
