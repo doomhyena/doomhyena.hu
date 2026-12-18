@@ -12,6 +12,7 @@ The site is a single-page portfolio with a dark flat design, JetBrains Mono typo
 - Tailwind CSS
 - Lucide React
 - Framer Motion
+- marked (Markdown rendering for the blog)
 
 ## Features
 
@@ -25,6 +26,7 @@ The site is a single-page portfolio with a dark flat design, JetBrains Mono typo
 - Career goals section
 - Contact links for GitHub, Discord, and email
 - Bilingual portfolio content (English/Hungarian)
+- Separate Markdown-based blog page (`#/blog`)
 
 ## Project Structure
 
@@ -75,6 +77,23 @@ npm run preview
 - `npm run build` - create a production build
 - `npm run preview` - preview the production build locally
 - `npm run lint` - run ESLint
+
+## Blog
+
+The blog lives on its own page (`#/blog`) and is built from Markdown files in `src/content/blog/`. The file name is the URL slug (`my-post.md` -> `#/blog/my-post`). Each post is written in a single language.
+
+```md
+---
+title: My post
+date: 2026-12-18
+description: One sentence shown on the list page.
+tags: [one, two]
+lang: en        # hu or en
+draft: true     # optional, hidden from the production build
+---
+
+Start headings at `##`, the title is rendered by the page.
+```
 
 ## Content Customization
 
