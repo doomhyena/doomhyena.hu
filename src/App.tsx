@@ -1,9 +1,11 @@
-import { Moon, Sun } from "lucide-react";
+import { useEffect, useRef } from "react";
 
 import { LanguageProvider, useLanguage } from "./context/LanguageContext";
-import { ThemeProvider, useTheme } from "./context/ThemeContext";
+import { ThemeProvider } from "./context/ThemeContext";
+import { useRoute } from "./lib/useRoute";
 import { Navbar } from "./components/layout/Navbar";
-import { Container } from "./components/layout/Container";
+import { Footer } from "./components/layout/Footer";
+import { BlogPage } from "./components/pages/BlogPage";
 import { AboutSection } from "./components/sections/AboutSection";
 import { CareerGoalsSection } from "./components/sections/CareerGoalsSection";
 import { ContactSection } from "./components/sections/ContactSection";
@@ -14,8 +16,28 @@ import { ProjectsSection } from "./components/sections/ProjectsSection";
 import { TechnologiesSection } from "./components/sections/TechnologiesSection";
 
 function AppInner() {
-  const { t, lang, setLang } = useLanguage();
-  const { theme, toggleTheme } = useTheme();
+  const { t } = useLanguage();
+  const route = useRoute();
+  const previousRoute = useRef(route.name);
+
+  // Hash routing: the browser cannot scroll to anchors of a page that was not
+  // rendered yet, so handle scrolling after each route change ourselves.
+  useEffect(() => {
+    const wasHome = previousRoute.current === "home";
+    previousRoute.current = route.name;
+
+    if (route.name !== "home") {
+      window.scrollTo({ top: 0, behavior: "instant" });
+      return;
+    }
+
+    const id = window.location.hash.slice(1);
+    if (id) {
+      requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView());
+    } else if (!wasHome) {
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+  }, [route]);
 
   return (
     <div className="min-h-screen bg-[var(--base)] text-[var(--text)]">
@@ -28,42 +50,23 @@ function AppInner() {
       />
 
       <main>
-        <HeroSection />
-        <ProjectsSection />
-        <AboutSection />
-        <ExperienceSection />
-        <TechnologiesSection />
-        <NetworkingSection />
-        <CareerGoalsSection />
-        <ContactSection />
+        {route.name === "home" ? (
+          <>
+            <HeroSection />
+            <ProjectsSection />
+            <AboutSection />
+            <ExperienceSection />
+            <TechnologiesSection />
+            <NetworkingSection />
+            <CareerGoalsSection />
+            <ContactSection />
+          </>
+        ) : (
+          <BlogPage route={route} />
+        )}
       </main>
 
-      <footer className="border-t border-white/10 py-8">
-        <Container>
-          <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-between">
-            <p className="text-sm text-[var(--subtext)]">
-              2024 - {new Date().getFullYear()} • {t.footer.brand}
-            </p>
-            <div className="flex items-center gap-2">
-              <button
-                type="button"
-                onClick={toggleTheme}
-                aria-label={theme === 'dark' ? t.footer.themeToLightAriaLabel : t.footer.themeToDarkAriaLabel}
-                className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-[var(--surface0)] text-[var(--subtext)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
-              >
-                {theme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
-              </button>
-              <button
-                type="button"
-                onClick={() => setLang(lang === 'en' ? 'hu' : 'en')}
-                className="rounded-full border border-white/10 bg-[var(--surface0)] px-4 py-2 text-sm text-[var(--subtext)] transition-colors hover:border-[var(--accent)] hover:text-white"
-              >
-                {t.footer.langToggleLabel}
-              </button>
-            </div>
-          </div>
-        </Container>
-      </footer>
+      <Footer />
     </div>
   );
 }

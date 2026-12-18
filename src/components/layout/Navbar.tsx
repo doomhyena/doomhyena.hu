@@ -35,7 +35,7 @@ export function Navbar({
             {items.map((item) => (
               <a
                 key={item.id}
-                href={`#${item.id}`}
+                href={item.href ?? `#${item.id}`}
                 className="rounded-full border border-white/10 bg-[var(--surface0)] px-4 py-2 text-sm text-[var(--subtext)] transition-colors hover:border-[var(--accent)] hover:text-white"
               >
                 {item.label}
@@ -69,7 +69,7 @@ export function Navbar({
             {items.map((item) => (
               <a
                 key={item.id}
-                href={`#${item.id}`}
+                href={item.href ?? `#${item.id}`}
                 onClick={() => setOpen(false)}
                 className="rounded-lg border border-white/10 bg-[var(--surface0)] px-4 py-3 text-sm text-[var(--subtext)] transition-colors hover:border-[var(--accent)] hover:text-white"
               >

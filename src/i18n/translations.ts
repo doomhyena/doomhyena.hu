@@ -88,6 +88,7 @@ export const translations = {
       { id: 'technologies', label: 'Technologies' },
       { id: 'networking', label: 'Systems' },
       { id: 'goals', label: 'Goals' },
+      { id: 'blog', label: 'Blog', href: '#/blog' },
       { id: 'contact', label: 'Contact' },
     ],
     hero: {
@@ -126,7 +127,6 @@ export const translations = {
       languagesValue: 'Hungarian (native) · English (B2) · German (A2)',
       socialLinks: [
         { label: 'GitHub', href: 'https://github.com/doomhyena', icon: 'github' },
-        { label: 'Discord', href: 'https://discord.com/users/864583234158460938', icon: 'discord' },
         { label: 'Yoursitee', href: 'https://yoursit.ee/doomhyena', icon: 'link' },
         { label: 'Email', href: 'mailto:contact@doomhyena.hu', icon: 'email' },
       ],
@@ -380,8 +380,17 @@ export const translations = {
       entries: [
         { label: 'Email', value: 'contact@doomhyena.hu', href: 'mailto:contact@doomhyena.hu', icon: 'email' },
         { label: 'GitHub', value: 'github.com/doomhyena', href: 'https://github.com/doomhyena', icon: 'github' },
-        { label: 'Discord', value: 'doomhyena', href: 'https://discord.com/users/864583234158460938', icon: 'discord' },
       ],
+    },
+    blog: {
+      eyebrow: 'Blog',
+      heading: 'Notes & write-ups',
+      description: 'Short posts about what I build, learn and run into along the way.',
+      minRead: 'min read',
+      back: 'All posts',
+      empty: 'No posts yet.',
+      notFoundTitle: 'Post not found',
+      notFoundText: 'This post does not exist (anymore). Head back to the list to see what is available.',
     },
     footer: {
       brand: 'doomhyena',
@@ -407,6 +416,7 @@ export const translations = {
       { id: 'technologies', label: 'Technológiák' },
       { id: 'networking', label: 'Rendszerek' },
       { id: 'goals', label: 'Célok' },
+      { id: 'blog', label: 'Blog', href: '#/blog' },
       { id: 'contact', label: 'Kapcsolat' },
     ],
     hero: {
@@ -445,7 +455,6 @@ export const translations = {
       languagesValue: 'Magyar (anyanyelv) · Angol (B2) · Német (A2)',
       socialLinks: [
         { label: 'GitHub', href: 'https://github.com/doomhyena', icon: 'github' },
-        { label: 'Discord', href: 'https://discord.com/users/864583234158460938', icon: 'discord' },
         { label: 'Yoursitee', href: 'https://yoursit.ee/doomhyena', icon: 'link' },
         { label: 'Email', href: 'mailto:contact@doomhyena.hu', icon: 'email' },
       ],
@@ -702,8 +711,17 @@ export const translations = {
       entries: [
         { label: 'Email', value: 'contact@doomhyena.hu', href: 'mailto:contact@doomhyena.hu', icon: 'email' },
         { label: 'GitHub', value: 'github.com/doomhyena', href: 'https://github.com/doomhyena', icon: 'github' },
-        { label: 'Discord', value: 'doomhyena', href: 'https://discord.com/users/864583234158460938', icon: 'discord' },
       ],
+    },
+    blog: {
+      eyebrow: 'Blog',
+      heading: 'Jegyzetek és írások',
+      description: 'Rövid írások arról, amit építek, tanulok, és ami közben szembejön.',
+      minRead: 'perc olvasás',
+      back: 'Összes poszt',
+      empty: 'Még nincs poszt.',
+      notFoundTitle: 'A poszt nem található',
+      notFoundText: 'Ez a poszt nem létezik (vagy már nem). Térj vissza a listához, hogy lásd, mi érhető el.',
     },
     footer: {
       brand: 'doomhyena',

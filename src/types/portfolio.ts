@@ -1,8 +1,9 @@
-export type SocialIcon = "github" | "discord" | "email" | "link";
+export type SocialIcon = "github" | "email" | "link";
 
 export interface NavItem {
   id: string;
   label: string;
+  href?: string;
 }
 
 export interface SocialLink {
