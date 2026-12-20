@@ -1,10 +1,11 @@
-import { ArrowUpRight, GitBranch, Link, Mail, MessageCircle } from "lucide-react";
+import { ArrowUpRight, Gamepad2, GitBranch, Link, Mail, MessageCircle } from "lucide-react";
 
 const iconMap = {
   github: GitBranch,
   discord: MessageCircle,
   email: Mail,
   link: Link,
+  itch: Gamepad2,
 };
 
 interface SocialButtonProps {

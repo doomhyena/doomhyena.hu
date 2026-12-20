@@ -8,7 +8,6 @@ import { Footer } from "./components/layout/Footer";
 import { BlogPage } from "./components/pages/BlogPage";
 import { AboutSection } from "./components/sections/AboutSection";
 import { CareerGoalsSection } from "./components/sections/CareerGoalsSection";
-import { ContactSection } from "./components/sections/ContactSection";
 import { ExperienceSection } from "./components/sections/ExperienceSection";
 import { HeroSection } from "./components/sections/HeroSection";
 import { NetworkingSection } from "./components/sections/NetworkingSection";
@@ -20,8 +19,6 @@ function AppInner() {
   const route = useRoute();
   const previousRoute = useRef(route.name);
 
-  // Hash routing: the browser cannot scroll to anchors of a page that was not
-  // rendered yet, so handle scrolling after each route change ourselves.
   useEffect(() => {
     const wasHome = previousRoute.current === "home";
     previousRoute.current = route.name;
@@ -59,7 +56,6 @@ function AppInner() {
             <TechnologiesSection />
             <NetworkingSection />
             <CareerGoalsSection />
-            <ContactSection />
           </>
         ) : (
           <BlogPage route={route} />

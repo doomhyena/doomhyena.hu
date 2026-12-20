@@ -89,7 +89,6 @@ export const translations = {
       { id: 'networking', label: 'Systems' },
       { id: 'goals', label: 'Goals' },
       { id: 'blog', label: 'Blog', href: '#/blog' },
-      { id: 'contact', label: 'Contact' },
     ],
     hero: {
       name: 'doomhyena',
@@ -126,7 +125,7 @@ export const translations = {
       languagesLabel: 'Languages',
       languagesValue: 'Hungarian (native) · English (B2) · German (A2)',
       socialLinks: [
-        { label: 'GitHub', href: 'https://github.com/doomhyena', icon: 'github' },
+        { label: 'itch.io', href: 'https://doomhyenadev.itch.io/', icon: 'itch' },
         { label: 'Yoursitee', href: 'https://yoursit.ee/doomhyena', icon: 'link' },
         { label: 'Email', href: 'mailto:contact@doomhyena.hu', icon: 'email' },
       ],
@@ -154,13 +153,13 @@ export const translations = {
         {
           name: 'Software Developer and Tester',
           href: '#',
-          date: '2024.09.01. – 2026.05.29.',
+          date: '2024.09.01. - 2026.05.29.',
           description: scholaDescEn,
         },
         {
           name: 'IT Systems and Application Operations Technician',
           href: '#',
-          date: '2025.11.14. – 2026.09.30.',
+          date: '2025.11.14. - 2026.09.30.',
           description: sysOpsDescEn,
         },
         {
@@ -356,30 +355,19 @@ export const translations = {
       items: [
         {
           phase: '01',
-          title: 'Junior Software Developer',
-          description: 'I want to start my career by building useful software and improving my coding skills.',
+          title: 'Back-end Developer',
+          description: 'I want to focus on building robust and scalable backend systems.',
         },
         {
           phase: '02',
-          title: 'Junior System Administrator',
-          description: 'I want to build stronger skills in Linux, Windows, networks, and daily system work.',
+          title: 'Game Developer',
+          description: 'I want to start my career in game development by creating engaging and fun games.',
         },
         {
           phase: '03',
           title: 'Full Stack Developer',
           description: 'I want to work confidently across frontend, backend, databases, and deployment.',
-        },
-      ],
-    },
-    contact: {
-      eyebrow: 'Contact',
-      heading: 'Contact',
-      open: 'Open',
-      terminalTitle: '~/contact --show',
-      terminalCommand: '$ contact --show',
-      entries: [
-        { label: 'Email', value: 'contact@doomhyena.hu', href: 'mailto:contact@doomhyena.hu', icon: 'email' },
-        { label: 'GitHub', value: 'github.com/doomhyena', href: 'https://github.com/doomhyena', icon: 'github' },
+        }
       ],
     },
     blog: {
@@ -417,7 +405,6 @@ export const translations = {
       { id: 'networking', label: 'Rendszerek' },
       { id: 'goals', label: 'Célok' },
       { id: 'blog', label: 'Blog', href: '#/blog' },
-      { id: 'contact', label: 'Kapcsolat' },
     ],
     hero: {
       name: 'doomhyena',
@@ -454,7 +441,7 @@ export const translations = {
       languagesLabel: 'Nyelvek',
       languagesValue: 'Magyar (anyanyelv) · Angol (B2) · Német (A2)',
       socialLinks: [
-        { label: 'GitHub', href: 'https://github.com/doomhyena', icon: 'github' },
+        { label: 'itch.io', href: 'https://doomhyenadev.itch.io/', icon: 'itch' },
         { label: 'Yoursitee', href: 'https://yoursit.ee/doomhyena', icon: 'link' },
         { label: 'Email', href: 'mailto:contact@doomhyena.hu', icon: 'email' },
       ],
@@ -482,13 +469,13 @@ export const translations = {
         {
           name: 'Szoftverfejlesztő és Tesztelő',
           href: '#',
-          date: '2024.09.01. – 2026.05.29.',
+          date: '2024.09.01. - 2026.05.29.',
           description: scholaDescHu,
         },
         {
           name: 'Informatikai rendszer- és alkalmazás-üzemeltető technikus',
           href: '#',
-          date: '2025.11.14. – 2026.09.30.',
+          date: '2025.11.14. - 2026.09.30.',
           description: sysOpsDescHu,
         },
         {
@@ -700,17 +687,6 @@ export const translations = {
           description:
             'Magabiztosan szeretnék dolgozni frontenddel, backenddel, adatbázisokkal és telepítéssel.',
         },
-      ],
-    },
-    contact: {
-      eyebrow: 'Kapcsolat',
-      heading: 'Kapcsolat',
-      open: 'Megnyitás',
-      terminalTitle: '~/contact --show',
-      terminalCommand: '$ contact --show',
-      entries: [
-        { label: 'Email', value: 'contact@doomhyena.hu', href: 'mailto:contact@doomhyena.hu', icon: 'email' },
-        { label: 'GitHub', value: 'github.com/doomhyena', href: 'https://github.com/doomhyena', icon: 'github' },
       ],
     },
     blog: {
